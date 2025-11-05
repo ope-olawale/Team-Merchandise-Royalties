@@ -1,0 +1,11 @@
+[project]
+name = "team"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.merchandise-royalties]
+path = "contracts/merchandise-royalties.clar"
+depends_on = []
